@@ -3,8 +3,9 @@
     "id": "979888279251",
     "restype": "watchface",
     "name": "MD EDGE TRACK",
-    "description": "MD EDGE TRACK_沿边进度环_大字时间\n\nYES GOOGLE YES\n目前支持小米手环 10 / 11\n欢迎移步小红书 @叫我Brin就好 分享, 交流, 抽取福利",
+    "description": "## 本次更新\n\n- 新增 **小米手环 9**、**小米手环 9 Pro / 10 Pro**、**REDMI Watch 5 / 6**\n\n## 支持设备\n\n- 小米手环 10 / 11(含 NFC)\n- 小米手环 9\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 说明\n\n沿边进度环, 大字时间. YES GOOGLE YES\n\n欢迎移步小红书 @叫我Brin就好 分享, 交流, 抽取福利",
     "preview": [
+      "media/00-预览-新设备.png",
       "media/03-预览-产品.png",
       "media/04-预览-外圈说明.png",
       "media/05-预览-息屏到亮屏.png"
@@ -26,6 +27,31 @@
     }
   ],
   "downloads": {
+    "xmb9": {
+      "version": "0.0.0",
+      "file_name": "downloads/Edge Track Band9.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Edge Track Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Edge Track Pro.bin",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/Edge Track RW6.bin",
+      "versionCode": 0
+    },
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/Edge Track RW6.bin",
+      "versionCode": 0
+    },
     "xmb10": {
       "version": "0.0.0",
       "file_name": "downloads/Edge Track.bin",
