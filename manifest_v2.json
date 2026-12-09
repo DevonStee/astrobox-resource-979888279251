@@ -74,6 +74,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "MD EDGE TRACK",
+        "description": "## This update\n\n- Added **Xiaomi Smart Band 9**, **Xiaomi Smart Band 9 Pro / 10 Pro**, **REDMI Watch 5 / 6**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Notes\n\nA progress ring along the edge, big time digits. YES GOOGLE YES\n\nCome over to Xiaohongshu (RedNote) @叫我Brin就好 to share, chat and enter giveaways"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
